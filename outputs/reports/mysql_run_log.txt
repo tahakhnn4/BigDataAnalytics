@@ -1,0 +1,29 @@
+version()
+9.7.4
+dim_date 1095 rows loaded and counted
+dim_station 30 rows loaded and counted
+fact_hourly 18283 rows loaded and counted
+fact_station_daily 32849 rows loaded and counted
+fact_feeder_daily 89477 rows loaded and counted
+['year', 'day_type', 'avg_daily']
+   2021 Saturday 113047
+   2021 Sunday 83831
+   2021 Weekday 150914
+   2022 Saturday 165020
+   2022 Sunday 119885
+   2022 Weekday 211832
+   2023 Saturday 175609
+   2023 Sunday 127925
+   2023 Weekday 226097
+['station', 'year', 'avg_daily']
+   Saddar Bazar 2023 15209
+   University of Peshawar 2023 13562
+   Malik Saad Shaheed 2023 12713
+   Board Bazar 2023 11149
+   Hashtnagri 2023 9583
+--- analyst: allowed view
+year	month	riders
+2021	1	3812439
+2021	2	4067213
+--- analyst: base table
+ERROR 1142 (42000) at line 1: SELECT command denied to user 'brt_analyst'@'localhost' for table 'fact_hourly'

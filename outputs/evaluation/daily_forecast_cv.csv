@@ -1,0 +1,12 @@
+protocol,model,cv_rmse_2021_22,params
+A strict,"Baseline: weekday mean, last 12 months",46495.627105280015,
+B day-ahead,Baseline: same weekday last week,25842.588660679445,
+A strict,Ridge (log),39218.66954465528,"{""regressor__ridge__alpha"": 1}"
+A strict,ElasticNet (log),36542.30880723632,"{""regressor__elasticnet__alpha"": 0.0005, ""regressor__elasticnet__l1_ratio"": 0.2}"
+A strict,Random Forest,53117.504868587785,"{""max_depth"": null, ""min_samples_leaf"": 5}"
+A strict,Gradient Boosting,42150.901816491634,"{""l2_regularization"": 5, ""learning_rate"": 0.03, ""max_iter"": 400, ""max_leaf_nodes"": 7}"
+B day-ahead,Ridge (log),21679.318392431796,"{""regressor__ridge__alpha"": 100}"
+B day-ahead,ElasticNet (log),22389.195834236336,"{""regressor__elasticnet__alpha"": 0.03, ""regressor__elasticnet__l1_ratio"": 0.5}"
+B day-ahead,Random Forest,26834.665795022982,"{""max_depth"": null, ""min_samples_leaf"": 2}"
+B day-ahead,Gradient Boosting,26894.23303132219,"{""l2_regularization"": 5, ""learning_rate"": 0.03, ""max_iter"": 200, ""max_leaf_nodes"": 7}"
+A strict,"ElasticNet (log), trend removed [POST-HOC]",61960.86262689991,"{""regressor__elasticnet__alpha"": 0.03, ""regressor__elasticnet__l1_ratio"": 0.5}"

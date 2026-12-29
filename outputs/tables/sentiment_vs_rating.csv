@@ -1,0 +1,4 @@
+sentiment,reviews,avg_rating,recommended_pct
+negative,6506,2.54,7.5
+neutral,7140,3.57,19.3
+positive,27744,7.27,72.9

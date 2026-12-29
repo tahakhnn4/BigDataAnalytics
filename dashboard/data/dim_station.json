@@ -1,0 +1,152 @@
+[
+ {
+  "station_id":1,
+  "station":"Chamkani",
+  "corridor_order":1
+ },
+ {
+  "station_id":2,
+  "station":"Sardar Garhi",
+  "corridor_order":2
+ },
+ {
+  "station_id":3,
+  "station":"Chughal Pura",
+  "corridor_order":3
+ },
+ {
+  "station_id":4,
+  "station":"Faisal Colony",
+  "corridor_order":4
+ },
+ {
+  "station_id":5,
+  "station":"Old Haji Camp",
+  "corridor_order":5
+ },
+ {
+  "station_id":6,
+  "station":"Lahore Adda",
+  "corridor_order":6
+ },
+ {
+  "station_id":7,
+  "station":"Gulbahar Chowk",
+  "corridor_order":7
+ },
+ {
+  "station_id":8,
+  "station":"Hashtnagri",
+  "corridor_order":8
+ },
+ {
+  "station_id":9,
+  "station":"Malik Saad Shaheed",
+  "corridor_order":9
+ },
+ {
+  "station_id":10,
+  "station":"Khyber Bazar",
+  "corridor_order":10
+ },
+ {
+  "station_id":11,
+  "station":"Shoba Bazar",
+  "corridor_order":11
+ },
+ {
+  "station_id":12,
+  "station":"Dabgari Gardens",
+  "corridor_order":12
+ },
+ {
+  "station_id":13,
+  "station":"Railway Station",
+  "corridor_order":13
+ },
+ {
+  "station_id":14,
+  "station":"FC Chowk",
+  "corridor_order":14
+ },
+ {
+  "station_id":15,
+  "station":"Saddar Bazar",
+  "corridor_order":15
+ },
+ {
+  "station_id":16,
+  "station":"Mall Road",
+  "corridor_order":16
+ },
+ {
+  "station_id":17,
+  "station":"Tehkal Payyan",
+  "corridor_order":17
+ },
+ {
+  "station_id":18,
+  "station":"Tehkal Bala",
+  "corridor_order":18
+ },
+ {
+  "station_id":19,
+  "station":"Abdara Road",
+  "corridor_order":19
+ },
+ {
+  "station_id":20,
+  "station":"University Town",
+  "corridor_order":20
+ },
+ {
+  "station_id":21,
+  "station":"University of Peshawar",
+  "corridor_order":21
+ },
+ {
+  "station_id":22,
+  "station":"Islamia College",
+  "corridor_order":22
+ },
+ {
+  "station_id":23,
+  "station":"Board Bazar",
+  "corridor_order":23
+ },
+ {
+  "station_id":24,
+  "station":"Mall of Hayatabad",
+  "corridor_order":24
+ },
+ {
+  "station_id":25,
+  "station":"Bab-e-Peshawar",
+  "corridor_order":25
+ },
+ {
+  "station_id":26,
+  "station":"Hayatabad Phase 3",
+  "corridor_order":26
+ },
+ {
+  "station_id":27,
+  "station":"Tatara Park",
+  "corridor_order":27
+ },
+ {
+  "station_id":28,
+  "station":"PDA",
+  "corridor_order":28
+ },
+ {
+  "station_id":29,
+  "station":"Hospital Chowk",
+  "corridor_order":29
+ },
+ {
+  "station_id":30,
+  "station":"Karkhano Market",
+  "corridor_order":30
+ }
+]

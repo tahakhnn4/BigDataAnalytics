@@ -1,0 +1,86 @@
+
+### 01_create_datasets.sql: 2 statements parse as BigQuery SQL
+
+### 02_sheets_external_table.sql: 2 statements parse as BigQuery SQL
+
+### 03_normalise_sales.sql: 3 statements parse as BigQuery SQL
+
+### 04_sales_queries.sql: 2 statements parse as BigQuery SQL
+        country  invoices   revenue
+ United Kingdom       390 179721.56
+         France        11   8956.37
+          Spain         4   8659.58
+    Netherlands         2   5158.00
+        Germany        10   4428.29
+        Finland         2   2371.97
+        Belgium         3   1493.75
+           EIRE         2   1287.73
+         Cyprus         1   1109.32
+Channel Islands         1    914.24
+                      product_name  units  revenue
+WHITE HANGING HEART T-LIGHT HOLDER 2655.0  6909.37
+FAIRY CAKE FLANNEL ASSORTED COLOUR 3232.0  6684.31
+                RABBIT NIGHT LIGHT 2706.0  5704.80
+     GIN AND TONIC DIET METAL SIGN 2106.0  3986.72
+                     PARTY BUNTING  691.0  3776.61
+                            Manual   58.0  3649.49
+          REGENCY CAKESTAND 3 TIER  263.0  3418.08
+                    DOTCOM POSTAGE   15.0  3073.76
+                DOORMAT UNION FLAG  548.0  2647.94
+                    DOORMAT HEARTS  539.0  2580.63
+
+### 05_survey_multi_answer.sql: 2 statements parse as BigQuery SQL
+       answer  respondents  pct_of_respondents
+      At home         3644                91.7
+At the office         1430                36.0
+    At a cafe         1170                29.5
+    On the go          705                17.7
+None of these           36                 0.9
+
+### 06_taxi_2018.sql: 4 statements parse as BigQuery SQL
+ pickup_hour  trips  avg_miles  avg_fare
+           0   7472       3.39     12.78
+           1   4275       3.18     12.02
+           2   2719       3.23     12.11
+           3   1804       3.61     13.40
+           4   1868       4.40     15.23
+           5   3257       4.57     15.48
+           6   3009       3.14     11.95
+           7     18       3.12     11.81
+           8      4       1.25      6.38
+          17      7       2.62     11.57
+ payment_type  trips  avg_total  tip_pct
+            1  16455      18.42     20.3
+            2   8263      13.13      0.0
+            3    192      14.27      0.0
+            4     52      14.55      0.0
+                   zone_name   borough  trips  avg_total
+                Clinton East Manhattan   1230      15.64
+   Times Sq/Theatre District Manhattan   1220      17.04
+                East Village Manhattan   1170      14.69
+Penn Station/Madison Sq West Manhattan    874      13.12
+                    Union Sq Manhattan    858      15.06
+                East Chelsea Manhattan    849      14.17
+            Garment District Manhattan    848      12.98
+              Midtown Center Manhattan    835      15.81
+             Lower East Side Manhattan    809      15.07
+                West Village Manhattan    776      15.82
+ pickup_hour  avg_mph
+           0     17.5
+           1     17.9
+           2     18.1
+           3     19.6
+           4     22.9
+           5     23.3
+           6     17.8
+           7     16.7
+           8     14.6
+          17     11.9
+
+### 07_brt_query.sql: 1 statements parse as BigQuery SQL
+ year  top3_hour_share_pct
+ 2021                 25.4
+ 2022                 25.4
+ 2023                 26.2
+
+fact rows 11855 | orphan products 0

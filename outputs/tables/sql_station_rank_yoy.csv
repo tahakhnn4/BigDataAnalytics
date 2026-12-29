@@ -1,0 +1,91 @@
+station,yr,avg_daily,rnk,yoy_pct
+Saddar Bazar,2023,15209.0,1,6.5
+University of Peshawar,2023,13562.0,2,7.3
+Malik Saad Shaheed,2023,12713.0,3,-0.6
+Board Bazar,2023,11149.0,4,2.4
+Hashtnagri,2023,9583.0,5,0.3
+Karkhano Market,2023,9347.0,6,3.0
+Abdara Road,2023,9048.0,7,2.8
+Khyber Bazar,2023,7734.0,8,6.7
+Sardar Garhi,2023,7367.0,9,12.8
+Tehkal Payyan,2023,5198.0,10,6.5
+Gulbahar Chowk,2023,4759.0,11,12.4
+Lahore Adda,2023,4672.0,12,-7.3
+Hospital Chowk,2023,4255.0,13,10.9
+University Town,2023,3978.0,14,-3.0
+Islamia College,2023,3619.0,15,-5.9
+FC Chowk,2023,3493.0,16,-2.6
+Mall of Hayatabad,2023,3389.0,17,11.4
+Dabgari Gardens,2023,3338.0,18,-1.4
+Faisal Colony,2023,3126.0,19,-3.9
+Tehkal Bala,2023,3105.0,20,-2.0
+Mall Road,2023,2856.0,21,-1.1
+Old Haji Camp,2023,2725.0,22,-2.7
+Bab-e-Peshawar,2023,2591.0,23,5.0
+PDA,2023,2207.0,24,1.5
+Shoba Bazar,2023,1911.0,25,-7.4
+Chughal Pura,2023,1813.0,26,7.6
+Tatara Park,2023,1520.0,27,-19.5
+Hayatabad Phase 3,2023,1419.0,28,-2.8
+Railway Station,2023,1204.0,29,-3.2
+Chamkani,2023,633.0,30,26.0
+Saddar Bazar,2022,14276.0,1,40.4
+Malik Saad Shaheed,2022,12789.0,2,38.5
+University of Peshawar,2022,12637.0,3,43.2
+Board Bazar,2022,10891.0,4,44.7
+Hashtnagri,2022,9552.0,5,29.0
+Karkhano Market,2022,9071.0,6,33.0
+Abdara Road,2022,8804.0,7,43.8
+Khyber Bazar,2022,7246.0,8,30.5
+Sardar Garhi,2022,6532.0,9,37.1
+Lahore Adda,2022,5038.0,10,31.9
+Tehkal Payyan,2022,4880.0,11,50.3
+Gulbahar Chowk,2022,4233.0,12,54.4
+University Town,2022,4099.0,13,39.9
+Islamia College,2022,3846.0,14,37.9
+Hospital Chowk,2022,3837.0,15,50.9
+FC Chowk,2022,3585.0,16,25.8
+Dabgari Gardens,2022,3385.0,17,31.9
+Faisal Colony,2022,3254.0,18,32.0
+Tehkal Bala,2022,3170.0,19,26.9
+Mall of Hayatabad,2022,3042.0,20,35.4
+Mall Road,2022,2887.0,21,23.1
+Old Haji Camp,2022,2802.0,22,23.2
+Bab-e-Peshawar,2022,2468.0,23,33.1
+PDA,2022,2174.0,24,25.8
+Shoba Bazar,2022,2064.0,25,12.8
+Tatara Park,2022,1888.0,26,20.4
+Chughal Pura,2022,1686.0,27,23.8
+Hayatabad Phase 3,2022,1460.0,28,27.2
+Railway Station,2022,1244.0,29,34.0
+Chamkani,2022,502.0,30,1.4
+Saddar Bazar,2021,10169.0,1,
+Malik Saad Shaheed,2021,9233.0,2,
+University of Peshawar,2021,8825.0,3,
+Board Bazar,2021,7529.0,4,
+Hashtnagri,2021,7403.0,5,
+Karkhano Market,2021,6818.0,6,
+Abdara Road,2021,6123.0,7,
+Khyber Bazar,2021,5553.0,8,
+Sardar Garhi,2021,4764.0,9,
+Lahore Adda,2021,3819.0,10,
+Tehkal Payyan,2021,3248.0,11,
+University Town,2021,2929.0,12,
+FC Chowk,2021,2849.0,13,
+Islamia College,2021,2788.0,14,
+Gulbahar Chowk,2021,2742.0,15,
+Dabgari Gardens,2021,2566.0,16,
+Hospital Chowk,2021,2544.0,17,
+Tehkal Bala,2021,2497.0,18,
+Faisal Colony,2021,2465.0,19,
+Mall Road,2021,2345.0,20,
+Old Haji Camp,2021,2274.0,21,
+Mall of Hayatabad,2021,2246.0,22,
+Bab-e-Peshawar,2021,1855.0,23,
+Shoba Bazar,2021,1829.0,24,
+PDA,2021,1728.0,25,
+Tatara Park,2021,1568.0,26,
+Chughal Pura,2021,1362.0,27,
+Hayatabad Phase 3,2021,1147.0,28,
+Railway Station,2021,928.0,29,
+Chamkani,2021,496.0,30,

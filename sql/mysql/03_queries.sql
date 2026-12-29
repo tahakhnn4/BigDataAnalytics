@@ -1,0 +1,2 @@
+SELECT d.year, d.day_type, ROUND(AVG(t.r)) avg_daily FROM (SELECT date_key, SUM(ridership) r FROM fact_hourly GROUP BY date_key) t JOIN dim_date d USING (date_key) WHERE d.copy_error = 0 AND d.operational = 1 GROUP BY d.year, d.day_type ORDER BY 1, 2;
+SELECT s.station, d.year, ROUND(AVG(f.ridership)) avg_daily FROM fact_station_daily f JOIN dim_station s USING (station_id) JOIN dim_date d USING (date_key) WHERE d.year = 2023 AND d.operational = 1 GROUP BY s.station, d.year ORDER BY avg_daily DESC LIMIT 5;

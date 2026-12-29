@@ -1,0 +1,14 @@
+{
+ "train_first": "2021-01-01",
+ "train_last": "2022-12-31",
+ "n_train": 714,
+ "test_first": "2023-01-01",
+ "test_last": "2023-12-31",
+ "n_test_verified": 360,
+ "n_test_published": 363,
+ "year_2024_rows": 0,
+ "selected": {
+  "A strict": "ElasticNet (log)",
+  "B day-ahead": "Ridge (log)"
+ }
+}

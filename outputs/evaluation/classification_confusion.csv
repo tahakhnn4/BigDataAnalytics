@@ -1,0 +1,9 @@
+label,prediction,count,model
+0.0,1.0,314,Logistic Regression
+1.0,1.0,4188,Logistic Regression
+1.0,0.0,287,Logistic Regression
+0.0,0.0,3488,Logistic Regression
+0.0,1.0,299,"Random Forest (100 trees, depth 5)"
+1.0,1.0,4162,"Random Forest (100 trees, depth 5)"
+1.0,0.0,313,"Random Forest (100 trees, depth 5)"
+0.0,0.0,3503,"Random Forest (100 trees, depth 5)"

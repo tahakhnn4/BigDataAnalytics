@@ -1,0 +1,16 @@
+files 1-12 delivered; unique December events 391
+scored           mode=append   batches=7 input_rows=216 late_rows_dropped=0 last_batch_id=6
+window_update    mode=update   batches=7 input_rows=216 late_rows_dropped=0 last_batch_id=6
+daily_complete   mode=complete batches=6 input_rows=216 late_rows_dropped=0 last_batch_id=5
+scored rows: 204 distinct ids: 204 late ids: 0
+--- stopped, restarted ---
+files 13-24 delivered; unique December events 391
+scored           mode=append   batches=7 input_rows=203 late_rows_dropped=5 last_batch_id=13
+window_update    mode=update   batches=7 input_rows=203 late_rows_dropped=3 last_batch_id=13
+daily_complete   mode=complete batches=6 input_rows=203 late_rows_dropped=0 last_batch_id=11
+scored rows: 391 distinct ids: 391 late ids: 0
+--- restarted, no new files ---
+scored           mode=append   batches=1 input_rows=0 late_rows_dropped=0 last_batch_id=14
+window_update    mode=update   batches=1 input_rows=0 late_rows_dropped=0 last_batch_id=14
+daily_complete   mode=complete batches=1 input_rows=0 late_rows_dropped=0 last_batch_id=12
+scored rows: 391 distinct ids: 391 late ids: 0

@@ -1,0 +1,104 @@
+
+== spark_yearly_summary (3 rows)
+ year     riders  days  avg_daily
+ 2021 47895371.0   351   136454.0
+ 2022 69632642.0   363   191825.0
+ 2023 73667370.0   360   204632.0
+
+== spark_pivot_hour_daytype (17 rows)
+ hour  Weekday  Saturday  Sunday
+    6   3204.0    2555.0  1397.0
+    7  13521.0    8855.0  3900.0
+    8  15827.0   10105.0  5358.0
+    9  13291.0    9657.0  6147.0
+   10  12987.0   10082.0  7322.0
+   11  13676.0   10713.0  8192.0
+   12  15519.0   11696.0  8241.0
+   13  15507.0   12237.0  7932.0
+   14  15747.0   12148.0  8990.0
+   15  14884.0   11530.0  9419.0
+   16  15031.0   11724.0  9973.0
+   17  14639.0   11667.0  9975.0
+   18  12286.0   10462.0  9023.0
+   19   9430.0    8344.0  7107.0
+   20   7133.0    6185.0  5037.0
+   21   3782.0    3465.0  2893.0
+   22    629.0     611.0   523.0
+
+== spark_period_share (12 rows)
+ year         period     riders  share_pct
+ 2021 Afternoon peak 18792848.0       39.2
+ 2021         Midday 10399614.0       21.7
+ 2021     Early/late  9545396.0       19.9
+ 2021   Morning peak  9157513.0       19.1
+ 2022 Afternoon peak 26935379.0       38.7
+ 2022         Midday 14890871.0       21.4
+ 2022   Morning peak 14281227.0       20.5
+ 2022     Early/late 13525165.0       19.4
+ 2023 Afternoon peak 28424090.0       38.6
+ 2023   Morning peak 15907147.0       21.6
+ 2023         Midday 15633966.0       21.2
+ 2023     Early/late 13702167.0       18.6
+
+== sql_station_rank_yoy (90 rows)
+               station   yr  avg_daily  rnk  yoy_pct
+          Saddar Bazar 2023    15209.0    1      6.5
+University of Peshawar 2023    13562.0    2      7.3
+    Malik Saad Shaheed 2023    12713.0    3     -0.6
+           Board Bazar 2023    11149.0    4      2.4
+            Hashtnagri 2023     9583.0    5      0.3
+       Karkhano Market 2023     9347.0    6      3.0
+           Abdara Road 2023     9048.0    7      2.8
+          Khyber Bazar 2023     7734.0    8      6.7
+          Sardar Garhi 2023     7367.0    9     12.8
+         Tehkal Payyan 2023     5198.0   10      6.5
+
+== sql_daily_moving_average (1074 rows)
+      date   riders      ma7  diff_vs_7_rows_back
+2021-01-01 109519.0 109519.0                  NaN
+2021-01-02 104979.0 107249.0                  NaN
+2021-01-03  91722.0 102073.0                  NaN
+
+== sql_join_system_corridor_feeder (3 rows)
+  yr  days  system_avg  corridor_avg  feeder_avg  corr_system_corridor
+2021   351    136454.0      112858.0     47375.0                0.9940
+2022   363    191825.0      153324.0     77600.0                0.9987
+2023   360    204632.0      157289.0     94755.0                0.9894
+
+== spark_route_by_year (11 rows)
+route      2021      2022      2023
+DR-05 4163061.0 3924966.0 3758883.0
+DR-06 3408036.0 5281297.0 5482443.0
+DR-07 1567780.0 2105496.0 2507567.0
+DR-11       NaN       NaN 1267074.0
+DR-3A 3938722.0 4741005.0 4476204.0
+DR-3B 2352676.0 5252796.0 4477689.0
+DR-4B       NaN       NaN  927378.0
+ER-09 1229645.0 5294674.0 5674548.0
+ER-10       NaN 1568424.0 2531670.0
+ER-12       NaN       NaN 3169660.0
+ER-16       NaN       NaN   70969.0
+
+== retail_cleaning_counts (3 rows)
+                     stage  n_rows
+                       raw  541909
+after exact de-duplication  536641
+               valid sales  524878
+
+== sql_top_products_by_country (114 rows)
+       Country                     product   revenue  rn
+United Kingdom              DOTCOM POSTAGE 206248.77   1
+United Kingdom PAPER CRAFT , LITTLE BIRDIE 168469.60   2
+United Kingdom    REGENCY CAKESTAND 3 TIER 141996.09   3
+       Germany                     POSTAGE  21001.00   1
+        France                     POSTAGE  15454.00   1
+     Singapore                      Manual  12158.90   1
+
+== sentiment_vs_rating (3 rows)
+sentiment  reviews  avg_rating  recommended_pct
+ negative     6506        2.54              7.5
+  neutral     7140        3.57             19.3
+ positive    27744        7.27             72.9
+corr(polarity, overall_rating) = 0.654
+caught missing column: AnalysisException: [UNRESOLVED_COLUMN.WITH_SUGGESTION] A column or function parameter with name `passengers` cannot be resolved. 
+caught missing file: AnalysisException: [PATH_NOT_FOUND] Path does not exist: file:/home/claude/proj/data/processed/parquet/nope.

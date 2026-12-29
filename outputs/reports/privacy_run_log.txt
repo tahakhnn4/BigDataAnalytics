@@ -1,0 +1,14 @@
+customers 4338, distinct salted keys 4338
+unsalted hashes reversed by brute force over 5-digit ids: 4338 of 4338
+salted hashes reversed by the same attack: 0
+country groups with fewer than 5 customers (suppressed in reports): 18 of 37
++---------------+--------------------+--------------+------+
+|customer_masked|        customer_key|       Country|amount|
++---------------+--------------------+--------------+------+
+|          ***33|b72d18efcaf1a0514...|United Kingdom|  11.4|
+|          ***19|b3b616eebddb65558...|United Kingdom|  19.5|
+|          ***97|1a1b4542bf34812ad...|United Kingdom|  15.0|
+|          ***97|1a1b4542bf34812ad...|United Kingdom|  6.96|
+|          ***97|1a1b4542bf34812ad...|United Kingdom|  10.2|
++---------------+--------------------+--------------+------+
+

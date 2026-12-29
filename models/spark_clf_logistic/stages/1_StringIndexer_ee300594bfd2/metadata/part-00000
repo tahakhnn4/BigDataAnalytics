@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1798556659783,"sparkVersion":"3.5.7","uid":"StringIndexer_ee300594bfd2","paramMap":{"outputCols":["cab_i","typ_i"],"handleInvalid":"keep","inputCols":["cabin_flown","type_traveller"]},"defaultParamMap":{"stringOrderType":"frequencyDesc","outputCol":"StringIndexer_ee300594bfd2__output","handleInvalid":"error"}}

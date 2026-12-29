@@ -1,0 +1,23 @@
+// DAX for Power BI Desktop. NOT yet opened in Power BI: it was written against the CSVs in dashboard/data.
+// --- Measures (table: fact_hourly unless noted)
+Total Riders = SUM(fact_hourly[ridership])
+Verified Riders = CALCULATE([Total Riders], dim_date[copy_error] = 0)
+Operating Days = CALCULATE(DISTINCTCOUNT(dim_date[date_key]), dim_date[operational] = 1, dim_date[copy_error] = 0)
+Average Daily Riders = DIVIDE(CALCULATE([Total Riders], dim_date[operational] = 1, dim_date[copy_error] = 0), [Operating Days])
+Riders Previous Year = CALCULATE([Total Riders], SAMEPERIODLASTYEAR(dim_date[date_key]))
+Riders YoY % = DIVIDE([Total Riders] - [Riders Previous Year], [Riders Previous Year])
+Riders YTD = TOTALYTD([Total Riders], dim_date[date_key])
+Peak Hour Riders = MAXX(VALUES(fact_hourly[hour]), [Average Daily Riders])
+Station Riders = SUM(fact_station_daily[ridership])
+Station Rank = IF(HASONEVALUE(dim_station[station]), RANKX(ALL(dim_station[station]), [Station Riders], , DESC))
+Feeder Riders = SUM(fact_feeder_daily[ridership])
+Forecast MAE = AVERAGEX(FILTER(fact_forecast_2023, fact_forecast_2023[copy_error] = 0), ABS(fact_forecast_2023[forecast] - fact_forecast_2023[actual]))
+Forecast WAPE % = DIVIDE(SUMX(FILTER(fact_forecast_2023, fact_forecast_2023[copy_error] = 0), ABS(fact_forecast_2023[forecast] - fact_forecast_2023[actual])), CALCULATE(SUM(fact_forecast_2023[actual]), fact_forecast_2023[copy_error] = 0))
+// --- Calculated columns
+// in fact_hourly
+Period = SWITCH(TRUE(), fact_hourly[hour] >= 7 && fact_hourly[hour] <= 9, "Morning peak", fact_hourly[hour] >= 10 && fact_hourly[hour] <= 12, "Midday", fact_hourly[hour] >= 13 && fact_hourly[hour] <= 17, "Afternoon peak", "Early/late")
+// in dim_date  (then: Sort by column month_name -> month)
+Year Month = FORMAT(dim_date[date_key], "YYYY-MM")
+// --- Calculated tables
+Monthly Summary = ADDCOLUMNS(SUMMARIZE(dim_date, dim_date[year], dim_date[month]), "Riders", [Total Riders])
+Top 10 Stations = TOPN(10, ADDCOLUMNS(VALUES(dim_station[station]), "Riders", [Station Riders]), [Riders], DESC)

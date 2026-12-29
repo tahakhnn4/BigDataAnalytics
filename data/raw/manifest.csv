@@ -1,0 +1,9 @@
+file,bytes,sha256,url
+brt_reports/zu_peshawar_ridership_2021.pdf,1523865,0c08df26122d0e28335216694ec3d353020143fc5eeb8b60d62747ed36ff9c25,https://transpeshawar.pk/wp-content/uploads/2023/09/Annual-Ridership-Book-2021.pdf
+brt_reports/zu_peshawar_ridership_2022.pdf,2045499,969be0b91ec2355e58a37b3100321d3c2857a6dea1f7649ef310aecd5979ef86,https://transpeshawar.pk/wp-content/uploads/2023/08/BRT-Annual-Ridership-Book-2022.pdf
+brt_reports/zu_peshawar_ridership_2023.pdf,2444201,f41a567da7a34a049378672905d679757ef885581b647d0f5f0c694a0862357f,https://transpeshawar.pk/wp-content/uploads/2025/07/Ridership-Book-Report-2023.pdf
+public_datasets/online_retail.csv,45038760,a2f79bbdd4463df6db8a3f5a50b9c980ae8f645a370bf5e2c0d6097f9e817b05,https://raw.githubusercontent.com/databricks/Spark-The-Definitive-Guide/master/data/retail-data/all/online-retail-dataset.csv
+public_datasets/skytrax_airline_reviews.csv,34752262,e420602d40048a42d938143f45fdeb23a70b57160301c7ded81be91f80c3105a,https://raw.githubusercontent.com/quankiquanki/skytrax-reviews-dataset/master/data/airline.csv
+public_datasets/coffee_survey.csv,2192211,a8eaca22921481ceb2151667851c684d8de79754aa6a1f0b19dc8d419dee2272,https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2024/2024-05-14/coffee_survey.csv
+public_datasets/yellow_tripdata_2018-03_excerpt.csv,2300602,654a4edf3ccb66fcef9bb958bd8ca6f14fb5bf500c8573b15a2fd0d2025e3ff4,https://raw.githubusercontent.com/ammar1y/Data-Science-Research-Project/master/Code%20Notebooks/NYC_taxi_data/yellow_tripdata_2018-03.csv
+public_datasets/taxi_zone_lookup.csv,12322,598bfdd5170dcd8b9cfb5ec7f8dc283552e1b79cf0bcf3b7a0463fec1bfef115,https://raw.githubusercontent.com/ammar1y/Data-Science-Research-Project/master/Code%20Notebooks/NYC_taxi_data/additional_files/taxi_zone_lookup.csv

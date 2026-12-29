@@ -1,0 +1,14 @@
+rule,flagged_in_clean,injected,flagged_in_injected,injected_caught
+R01 date present,0,40,40,40
+R02 date valid ISO format,0,40,40,40
+R03 date in 2021-2023 (2024 excluded),0,40,40,40
+R04 hour present,0,40,40,40
+R05 hour within service 6-22,0,40,40,40
+R06 ridership present,0,40,40,40
+R07 ridership numeric,0,40,40,40
+R08 ridership not negative,0,40,40,40
+R09 ridership is a whole number,0,40,40,40
+R10 date-hour unique,0,40,40,40
+R11 weekday matches date,0,40,80,40
+R12 below 5x hourly median,0,40,40,40
+R13 day profile not copied from another date,0,0,0,0
